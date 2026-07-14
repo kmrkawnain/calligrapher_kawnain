@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Custom Order | Calligrapher_Kawnain
+
+</title>
+
+<link rel="icon"
+href="images/logo.png">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Cinzel:wght@500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<div id="loader">
+    <div class="loader-circle"></div>
+</div>
+<header>
+
+<div class="container">
+
+<div class="logo">
+
+<a href="index.html">
+
+<img src="images/logo.png">
+
+<span>
+
+Calligrapher_Kawnain
+
+</span>
+
+</a>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="shop.html">Shop</a></li>
+
+<li><a class="active" href="custom-order.html">Custom Order</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero"
+style="height:50vh;">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<h1>
+
+Custom Order
+
+</h1>
+
+<p>
+
+Create your personalized handmade calligraphy artwork.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="custom-order">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>
+
+Order Form
+
+</h2>
+
+<p>
+
+Fill all the details below.
+
+</p>
+
+</div>
+
+<form id="orderForm">
+<div class="form-group">
+
+<label>
+Full Name
+</label>
+
+<input
+type="text"
+id="name"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Phone Number
+</label>
+
+<input
+type="tel"
+id="phone"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Email Address
+</label>
+
+<input
+type="email"
+id="email"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Delivery Address
+</label>
+
+<textarea
+id="address"
+rows="3"
+required>
+
+</textarea>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Language
+</label>
+
+<select id="language">
+
+<option>Arabic</option>
+<option>Urdu</option>
+<option>English</option>
+<option>Persian</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Artwork Size
+</label>
+
+<select id="size">
+
+<option>A4</option>
+<option>A3</option>
+<option>A2</option>
+<option>A1</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Calligraphy Text
+</label>
+
+<textarea
+id="text"
+rows="5"
+required>
+
+</textarea>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Additional Notes
+</label>
+
+<textarea
+id="notes"
+rows="4">
+
+</textarea>
+
+</div>
+<div class="form-group">
+
+<label>
+Frame Type
+</label>
+
+<select id="frame">
+
+<option>Without Frame</option>
+<option>Black Frame</option>
+<option>Golden Frame</option>
+<option>Wooden Frame</option>
+<option>Premium Luxury Frame</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Quantity
+</label>
+
+<input
+type="number"
+id="quantity"
+value="1"
+min="1"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Delivery Type
+</label>
+
+<select id="delivery">
+
+<option>Standard Delivery</option>
+<option>Express Delivery</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Payment Method
+</label>
+
+<select id="payment">
+
+<option>Cash On Delivery</option>
+<option>UPI</option>
+<option>Bank Transfer</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Reference Image
+</label>
+
+<input
+type="file"
+id="reference"
+accept="image/*">
+
+</div>
+
+
+<div class="form-group">
+
+<button
+type="submit"
+class="btn">
+
+Submit Order
+
+</button>
+
+</div>
+
+
+</form>
+
+</div>
+
+</section>
+<!--========================
+FOOTER
+========================-->
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+
+<h3>
+Calligrapher_Kawnain
+</h3>
+
+<p>
+Premium handmade Islamic & custom calligraphy with elegant craftsmanship.
+</p>
+
+</div>
+
+<div>
+
+<h3>
+Quick Links
+</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="custom-order.html">Custom Order</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>
+Contact
+</h3>
+
+<p><i class="fa-solid fa-phone"></i> 6006049563</p>
+
+<p><i class="fa-solid fa-envelope"></i> javeedlaway905@gmail.com</p>
+
+<p><i class="fa-solid fa-location-dot"></i> Kashmir, India</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2026 Calligrapher_Kawnain. All Rights Reserved.
+
+</div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
